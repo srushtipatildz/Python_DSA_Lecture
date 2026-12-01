@@ -28,9 +28,17 @@ class stack:
         if temp is None:
             print("Empty")
         else:
-            print("Camcelled ticket:",temp.ticket_id)
+            print("Cancelled ticket:",temp.ticket_id)
             self.top=self.top.next
 # SEARCH
+    def search(self,key):
+        temp=self.top
+        while temp is not None:
+            if temp.ticket_id==key:
+                print("Ticket Found",key)
+                return
+            temp=temp.next
+
 s=stack()
 s.push(10)
 s.push(20)
@@ -39,4 +47,4 @@ s.push(40)
 print("All Booked tickets!")
 s.display()
 s.pop()
-s.display()
+s.search(30)
