@@ -38,7 +38,14 @@ class stack:
                 print("Ticket Found",key)
                 return
             temp=temp.next
-
+#COUNT:
+    def count(self):
+        temp=self.top
+        c=0
+        while temp is not None:
+            c=c+1
+            temp=temp.next
+        print("Total Tickets:",c)
 s=stack()
 s.push(10)
 s.push(20)
@@ -48,3 +55,4 @@ print("All Booked tickets!")
 s.display()
 s.pop()
 s.search(30)
+s.count()
