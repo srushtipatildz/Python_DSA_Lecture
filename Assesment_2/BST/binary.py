@@ -15,7 +15,7 @@ class BST():
         if root is None:
             return Node(data)
 
-        if data<root.data:
+        if data<root.data: 
             root.left=self.insert(root.left,data)
 
         elif data>root.data:
@@ -24,23 +24,25 @@ class BST():
         return root 
     def add(self,data):
             self.root=self.insert(self.root,data)
-
+# INORDER(ASCENDING):LEFT--ROOT-RIGHT
     def inorder(self,root):
         if root is not None:
             self.inorder(root.left)
             print(root.data," ")
             self.inorder(root.right)
+# MINIMUM
     def minimum(self):
         temp=self.root
         while temp.left is not None:
             temp=temp.left
         print("Minimum:",temp.data)
+# MAXIMUM
     def maximum(self):
         temp=self.root
         while temp.right is not None:
             temp=temp.right
-        print("Maximim:",temp.data)
-
+        print("Maximum:",temp.data)
+# SEARCH:
     def search(self,root,key):
         if root is None:
             print("Not found")
@@ -50,7 +52,7 @@ class BST():
             self.search(root.left,key)
         else:
             self.search(root.right,key)
-    #PREORDER-->ROOT-LEFT-RIGHT
+#PREORDER-->ROOT-LEFT-RIGHT
     def preorder(self,root):
         if root is None:
             return 
@@ -58,7 +60,7 @@ class BST():
         self.preorder(root.left)
         self.preorder(root.right)
 
-    #POSTORDER--> LEFT-RIGHT-ROOT
+#POSTORDER--> LEFT-RIGHT-ROOT
     def postorder(self,root):
         if root is None:
             return
