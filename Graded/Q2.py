@@ -1,3 +1,4 @@
+# Quick sort
 def partition(arr, low, high):
     if low >= high:
         return
