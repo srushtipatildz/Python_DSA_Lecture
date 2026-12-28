@@ -10,5 +10,4 @@ def bubble_sort(arr):
     return arr
 array=[3,5,4,9,8,1]
 result=bubble_sort(array)
-print("sorted array:",result)
-
+print("sorted array:",result) 
